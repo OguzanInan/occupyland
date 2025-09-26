@@ -1,0 +1,19 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "deployer": "0x1E0C5DDaB5Ff59CEB7ebAD4e74Dcf2323CECE4A7",
+  "contracts": {
+    "Land": "0x80d192d8140151aD5971C11339240ED71401448d",
+    "GameToken": "0xd9e57ca2c24973f76a8814b35eE646A562469210",
+    "Game": "0xb01BE4bCB2Fcff144eD77e8765A76e25219064c2",
+    "GameFHE": "0xeFA30FdEdC902dC94253d1F146a1E9e93d5D7C78"
+  },
+  "timestamp": "2025-09-26T08:00:37.893Z",
+  "params": {
+    "totalParcels": 1000,
+    "baseURI": "https://example.com/metadata/",
+    "initialMintToDeployer": "1000000",
+    "fundGameRewardPool": "500000",
+    "useMockFHE": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "network": "localhost",
+  "chainId": "31337",
+  "deployer": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720",
+  "contracts": {
+    "Land": "0xe1Aa25618fA0c7A1CFDab5d6B456af611873b629",
+    "GameToken": "0xe1DA8919f262Ee86f9BE05059C9280142CF23f48",
+    "Game": "0x0C8E79F3534B00D9a3D4a856B665Bf4eBC22f2ba",
+    "GameFHE": "0xf7Cd8fa9b94DB2Aa972023b379c7f72c65E4De9D"
+  },
+  "timestamp": "2025-09-12T08:36:49.633Z"
+}
