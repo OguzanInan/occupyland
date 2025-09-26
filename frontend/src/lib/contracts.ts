@@ -48,9 +48,10 @@ export function getContractsByChainId(chainId: bigint) {
 }
 
 // 动态从根目录 deployments/*.json 读取地址，读取失败时回退到内置映射
+// Vite 5: `as: 'raw'` 已弃用，改为 { query: '?raw', import: 'default' }
 const DEPLOYMENT_LOADERS: Record<string, () => Promise<string>> = import.meta.glob(
   "../../../deployments/*.json",
-  { as: "raw" }
+  { query: "?raw", import: "default" }
 ) as any;
 
 type ResolvedContracts = ReturnType<typeof getContractsByChainId>;
